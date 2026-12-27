@@ -1501,6 +1501,13 @@ msgid "Foundation amount plus BOS amount."
 msgstr ""
 
 #. module: ssi_school_budget
+#: model:ir.model.fields,help:ssi_school_budget.field_school_budget__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+
+#. module: ssi_school_budget
 #: model:ir.model.fields,help:ssi_school_budget.field_school_budget_expense_line__basis
 msgid "Free-text calculation basis, e.g. '24 x 12 x Rp 3,500,000'."
 msgstr ""
@@ -2303,6 +2310,16 @@ msgstr ""
 #. module: ssi_school_budget
 #: model:ir.model.fields,field_description:ssi_school_budget.field_school_budget__parent_expense_allocation_ids
 msgid "Parent Expense Allocations"
+msgstr ""
+
+#. module: ssi_school_budget
+#: model:ir.model.fields,help:ssi_school_budget.field_school_budget__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
 msgstr ""
 
 #. module: ssi_school_budget
@@ -3515,6 +3532,16 @@ msgid ""
 "When enabled, this cost category is pushed down into the children's UP base "
 "(split by new students). Otherwise it goes into the US base (split by total "
 "students)."
+msgstr ""
+
+#. module: ssi_school_budget
+#: model:ir.model.fields,help:ssi_school_budget.field_school_budget__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
 
 #. module: ssi_school_budget
